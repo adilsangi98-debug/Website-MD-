@@ -17,6 +17,25 @@
  * (100% FAKE - Sirf mazak ke liye!)
  */
 
+/**
+ * Hack Command - Hacking prank animation
+ * COMMAND: .hack
+ */
+
+/**
+ * Hack Command - ULTRA SCARY Prank Animation 😂
+ * COMMAND: .hack
+ * BY UZAIR 🚨
+ * (100% FAKE - Sirf mazak ke liye!)
+ */
+
+/**
+ * ULTRA SCARY Hack Command - Advanced Hacking Prank Animation
+ * COMMAND: .hack
+ * BY UZAIR 🚨
+ * (100% FAKE - Sirf mazak ke liye!)
+ */
+
 'use strict';
 
 const delay = ms => new Promise(r => setTimeout(r, ms + Math.floor(Math.random() * 800)));
@@ -176,4 +195,10 @@ module.exports = {
       '💻 Quantum computers: NETWORKED',
       '🔮 Quantum simulations: RUNNING',
       '⚡ Quantum algorithms: EXECUTING',
-      '🌍 Global
+      '🌍 Global quantum domination: ACHIEVED',
+    ]);
+  }
+};
+
+module.exports = { name: 'hack', run };
+
